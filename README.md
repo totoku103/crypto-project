@@ -347,7 +347,7 @@ String combined = Pbkdf2Sha512PasswordEncoder.toCombined(salt, hash);
 
 ### Java 호환성
 - Gradle Toolchain으로 **JDK 8**을 강제하며, `./gradlew test`는 JDK 8로 전체 테스트를 실행합니다. CI는 Temurin 8을 사용합니다.
-- Gradle 9.6 자체는 **JVM 17 이상**에서만 실행됩니다. 기본 JDK가 8이면 Gradle을 실행할 JDK를 `JAVA_HOME`으로 지정합니다.
+- Gradle 9 자체는 **JVM 17 이상**에서만 실행됩니다. 기본 JDK가 8이면 Gradle을 실행할 JDK를 `JAVA_HOME`으로 지정합니다.
   컴파일과 테스트는 이와 무관하게 Toolchain의 JDK 8로 수행되므로 JDK 8도 함께 설치되어 있어야 합니다.
   ```bash
   JAVA_HOME=/path/to/jdk-21 ./gradlew test
