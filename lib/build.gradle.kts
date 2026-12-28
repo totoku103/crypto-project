@@ -66,7 +66,7 @@ publishing {
     repositories {
         maven {
             name = "Local"
-            url = uri("file:///Users/totoku103/Project-Private/totoku103-maven-repository/releases")
+            url = uri("file:///Users/totoku103/PrivateProjects/totoku103-maven-repository/releases")
         }
     }
 }
@@ -85,7 +85,7 @@ tasks.register("publishToGitHub") {
     dependsOn("publishMavenPublicationToLocalRepository")
 
     val injected = project.objects.newInstance<InjectedExecOps>()
-    val repoDir = file("/Users/totoku103/Project-Private/totoku103-maven-repository/releases")
+    val repoDir = file("/Users/totoku103/PrivateProjects/totoku103-maven-repository/releases")
     val version = libraryVersion
 
     doLast {
