@@ -15,7 +15,7 @@ plugins {
 }
 
 // 배포 버전. 여기 한 곳만 고치면 jar / publish / GitHub 배포에 모두 반영된다.
-val libraryVersion = "1.2.0"
+val libraryVersion = "1.2.1"
 
 repositories {
     // Use Maven Central for resolving dependencies.
