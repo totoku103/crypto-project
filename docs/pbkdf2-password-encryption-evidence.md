@@ -10,7 +10,7 @@
 | 항목 | 내용 |
 |------|------|
 | 알고리즘 | **PBKDF2-HMAC-SHA512** (salt + 반복 연산 기반 단방향 키 유도 함수) |
-| 구현 라이브러리 | BouncyCastle `bcprov-jdk18on` 1.81 (`PKCS5S2ParametersGenerator` + `SHA512Digest`) |
+| 구현 라이브러리 | BouncyCastle `bcprov-jdk18on` 1.87 (`PKCS5S2ParametersGenerator` + `SHA512Digest`) |
 | 표준 | PKCS #5 v2 / RFC 8018 (PBKDF2), [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) |
 | 저장 포맷 | 버전 문자 1자 + base64(salt + hash) 64자, 총 65자 (salt 내장) |
 | 구현 클래스 | `me.totoku103.crypto.password.Pbkdf2Sha512PasswordEncoder` |
