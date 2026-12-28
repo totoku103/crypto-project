@@ -10,7 +10,7 @@
 | 항목 | 내용 |
 |------|------|
 | 알고리즘 | **Argon2id** (메모리-하드 단방향 KDF) |
-| 구현 라이브러리 | BouncyCastle `bcprov-jdk18on` 1.81 (`Argon2BytesGenerator`) |
+| 구현 라이브러리 | BouncyCastle `bcprov-jdk18on` 1.87 (`Argon2BytesGenerator`) |
 | 표준 | RFC 9106 (Argon2), [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) 1순위 권장 알고리즘 |
 | 저장 포맷 | 표준 PHC 문자열 (파라미터·salt 내장, self-contained) |
 | 구현 클래스 | `me.totoku103.crypto.password.Argon2idPasswordEncoder` |
